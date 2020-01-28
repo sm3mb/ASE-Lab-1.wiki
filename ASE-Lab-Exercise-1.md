@@ -8,6 +8,10 @@ This Github desktop is the desktop application for github. Github is used as SVN
 This can be called as Git Bash which is used a command line interface to access github. There are several commands to perform different operations in git like git init, git add, git commit, git pull, git push, git checkout etc.
 ![](https://github.com/sm3mb/ASE-Lab-1/blob/master/Lab-1/GitBash.png)
 
+## ZenHub:
+This Zenhub plugin is used for project management which is very helpful in SDLC. This plugin is integrated with github which is easy to assign the tasks and make track of the project management.
+![](https://github.com/sm3mb/ASE-Lab-1/blob/master/Lab-1/Zenhub.png)
+
 ## Creately:
 Creately is a online tool which can be used to draw UML Diagrams.
 ![](https://github.com/sm3mb/ASE-Lab-1/blob/master/Lab-1/Creately.png)
