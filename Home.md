@@ -18,3 +18,16 @@ Creately is a online tool which can be used to draw UML Diagrams.
 VS Code is a IDE which can be used to write code for HTML, CSS, Javascript, Typescript etc.
 Mostly this can be used as a common IDE for Javascript frameworks and there are many useful extensions are available for vs code which makes coding easy.
 ![](https://github.com/sm3mb/ASE-Lab-1/blob/master/Lab-1/VS%20Code.png)
+
+## Brackets:
+Brackets is a IDE which is mostly used for markup languages.
+![](https://github.com/sm3mb/ASE-Lab-1/blob/master/Lab-1/Brackets.png)
+
+## Ionic CLI:
+Ionic is used to develop mobile applications. Ionic CLI is a command line interface which can be used in the development of the mobile apps.
+![](https://github.com/sm3mb/ASE-Lab-1/blob/master/Lab-1/Ionic.png)
+
+## Node and NPM:
+Node is a software which can be used to execute the node code using some commands. NPM is a Node Package Manager which can be used to install the dependency packages.
+![](https://github.com/sm3mb/ASE-Lab-1/blob/master/Lab-1/Node.png)
+![](https://github.com/sm3mb/ASE-Lab-1/blob/master/Lab-1/npm.png)
