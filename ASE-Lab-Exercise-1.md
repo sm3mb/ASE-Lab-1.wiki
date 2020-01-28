@@ -1,6 +1,4 @@
-## ASE Lab Exercise 1
-
-This lab is install the required softwares for Advanced Software Engineering
+This lab is to install the required softwares for Advanced Software Engineering
 
 ## GitHub Desktop:
 This Github desktop is the desktop application for github. Github is used as SVN source version control where code can be pushed to a repository and made available to all the team members. By using Github we can maintain the versions of our source code.
